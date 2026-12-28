@@ -1,10 +1,16 @@
 # Hi, I'm Pedram 👋
 
-### Backend Developer · Python · Django · Django REST Framework
+### Backend Developer · Python · Django · Full-Stack Development
 
-I build reliable, secure, and maintainable backend systems and REST APIs with a focus on clean architecture, database design, real-time features, automated testing, and production-ready development.
+I build reliable, secure, and maintainable software with a backend-first approach. My work spans REST API design, data modeling, transaction integrity, real-time features, automated testing, and production deployment.
 
-My experience includes building multi-user applications, authentication and authorization systems, RESTful APIs, real-time features, PostgreSQL-backed systems, Dockerized environments, API documentation, and CI/CD workflows.
+I'm the creator of [TeamBoard](https://teamboardapp.ir/), an open-source project management platform built with Django REST Framework and Next.js. I've also developed secure AI assistant integrations using MCP and OAuth 2.0/PKCE, and I bring experience in product development, UI/UX, technical team leadership, and mentoring.
+
+## 🚀 Selected Projects
+
+- **[TeamBoard](https://github.com/pedimmdi/teamboard)** — Open-source, multi-tenant project management platform with workspace-scoped RBAC, collaboration, a bilingual responsive interface, and MCP-based AI integration. [Live demo](https://teamboardapp.ir/)
+- **[WalletCore](https://github.com/pedimmdi/WalletCore)** — Transactional digital wallet backend with a double-entry ledger, atomic transactions, idempotency, and concurrency control.
+- **[Txtr](https://github.com/pedimmdi/txtr)** — Text-based social platform with REST APIs, real-time messaging, authentication, and data integrity constraints.
 
 ## 🛠️ Tech Stack
 
@@ -14,15 +20,24 @@ My experience includes building multi-user applications, authentication and auth
   <img src="https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white" alt="Django REST Framework" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="GitHub Actions" />
 </p>
 
 ## 🎯 Engineering Focus
 
-REST APIs · Authentication & Authorization · Database Design · API Security · Real-time Applications · Automated Testing · Clean Architecture · Docker · CI/CD
+- **Backend:** Django, DRF, REST APIs, authentication, RBAC, WebSockets
+- **Data & reliability:** PostgreSQL, Redis, asynchronous processing, database transactions, idempotency
+- **Quality & delivery:** pytest, Docker, CI/CD, API documentation
+- **Full-stack & product:** Next.js, TypeScript, UI/UX, requirements analysis
+- **AI integration:** MCP server development, LLM tool calling, OAuth 2.0/PKCE
 
----
+## 🤝 Let's Connect
+
+Open to backend and full-stack software engineering opportunities and open-source collaboration.
 
 <p>
   <a href="mailto:pedimmdi@gmail.com">
