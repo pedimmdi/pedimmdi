@@ -1,16 +1,16 @@
 # Hi, I'm Pedram 👋
 
-### Backend Developer · Python · Django · Full-Stack Development
+### Backend Developer · Python · Django · Django REST Framework
 
-I build reliable, secure, and maintainable software with a backend-first approach. My work spans REST API design, data modeling, transaction integrity, real-time features, automated testing, and production deployment.
+I design and build reliable, secure, and maintainable backend systems and REST APIs with Python, Django, and DRF. My focus is on service architecture, PostgreSQL data modeling, transaction integrity, concurrency control, asynchronous processing, API security, and automated testing.
 
-I'm the creator of [TeamBoard](https://teamboardapp.ir/), an open-source project management platform built with Django REST Framework and Next.js. I've also developed secure AI assistant integrations using MCP and OAuth 2.0/PKCE, and I bring experience in product development, UI/UX, technical team leadership, and mentoring.
+I'm the creator of [TeamBoard](https://teamboardapp.ir/), an open-source project management platform that I built and deployed end to end using Django REST Framework, PostgreSQL, and Next.js. I also work with secure AI assistant integrations through MCP and OAuth 2.0/PKCE, full-stack delivery, product development, and mentoring.
 
 ## 🚀 Selected Projects
 
-- **[TeamBoard](https://github.com/pedimmdi/teamboard)** — Open-source, multi-tenant project management platform with workspace-scoped RBAC, collaboration, a bilingual responsive interface, and MCP-based AI integration. [Live demo](https://teamboardapp.ir/)
-- **[WalletCore](https://github.com/pedimmdi/WalletCore)** — Transactional digital wallet backend with a double-entry ledger, atomic transactions, idempotency, and concurrency control.
-- **[Txtr](https://github.com/pedimmdi/txtr)** — Text-based social platform with REST APIs, real-time messaging, authentication, and data integrity constraints.
+- **[TeamBoard](https://github.com/pedimmdi/teamboard)** — Open-source, multi-tenant project management platform with workspace-scoped RBAC, REST APIs, task lifecycle management, asynchronous processing, and secure MCP-based AI integration. [Live demo](https://teamboardapp.ir/)
+- **[WalletCore](https://github.com/pedimmdi/WalletCore)** — Transactional digital wallet backend with a double-entry ledger, atomic transactions, PostgreSQL row-level locking, idempotency, concurrency control, and automated reconciliation.
+- **[Txtr](https://github.com/pedimmdi/txtr)** — Text-based social platform with REST APIs, real-time WebSocket messaging with Django Channels/Redis, JWT authentication, and data integrity constraints.
 
 ## 🛠️ Tech Stack
 
@@ -29,15 +29,15 @@ I'm the creator of [TeamBoard](https://teamboardapp.ir/), an open-source project
 
 ## 🎯 Engineering Focus
 
-- **Backend:** Django, DRF, REST APIs, authentication, RBAC, WebSockets
-- **Data & reliability:** PostgreSQL, Redis, asynchronous processing, database transactions, idempotency
-- **Quality & delivery:** pytest, Docker, CI/CD, API documentation
-- **Full-stack & product:** Next.js, TypeScript, UI/UX, requirements analysis
+- **Backend engineering:** Python, Django, DRF, REST APIs, service architecture, multi-tenant RBAC, authentication and authorization, WebSockets
+- **Data & reliability:** PostgreSQL, SQL, database modeling, transaction integrity, concurrency control, idempotency, Redis, Celery
+- **Quality & delivery:** pytest, API testing, OpenAPI/Swagger, Git, Docker, CI/CD, deployment and database recovery
 - **AI integration:** MCP server development, LLM tool calling, OAuth 2.0/PKCE
+- **Complementary skills:** Next.js, React, TypeScript, UI/UX, requirements analysis, product and project management
 
 ## 🤝 Let's Connect
 
-Open to backend and full-stack software engineering opportunities and open-source collaboration.
+Open to Python/Django backend engineering roles, backend-focused full-stack opportunities, and open-source collaboration.
 
 <p>
   <a href="mailto:pedimmdi@gmail.com">
